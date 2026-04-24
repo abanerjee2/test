@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python \"C:/Users/alexb/Downloads/parse_signout.py\")",
+      "Bash(python -c ' *)"
+    ]
+  }
+}
