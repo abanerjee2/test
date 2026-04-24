@@ -2,7 +2,13 @@
   "permissions": {
     "allow": [
       "Bash(python \"C:/Users/alexb/Downloads/parse_signout.py\")",
-      "Bash(python -c ' *)"
+      "Bash(python -c ' *)",
+      "Bash(mkdir -p \"C:/Users/alexb/Desktop/GI Sign out Code\")",
+      "Bash(cp \"C:/Users/alexb/Downloads/coded comments.10.12.16.docx\" \"C:/Users/alexb/Desktop/GI Sign out Code/\")",
+      "Bash(cp \"C:/Users/alexb/Downloads/signout_templates.csv\" \"C:/Users/alexb/Desktop/GI Sign out Code/\")",
+      "Bash(cp \"C:/Users/alexb/Downloads/parse_signout.py\" \"C:/Users/alexb/Desktop/GI Sign out Code/\")",
+      "Bash(python parse_signout.py)",
+      "WebSearch"
     ]
   }
 }
